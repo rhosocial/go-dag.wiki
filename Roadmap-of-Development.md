@@ -32,22 +32,12 @@ No new features will be introduced, only bug and security fixes will be made.
 
 Compared with `simple.DAG`, `standard.DAG` supports the following:
 
-### Event
+* `Cache`: Package cache defines the cache interface and the simplest cache implementation.
+* `Channel`: Package channel helps the workflow manage the transit channel.
+* `Context`: Package context provides a flexible context implementation for managing cancellations, deadlines, and request-scoped values across Goroutines.
+* `Logger`: Package logger provides an event subscriber and a basic log event.
+* `Transit`: Package transit focuses on managing workflows with fixed start and end nodes, utilizing an Option pattern for graph initialization, in contrast to the channel package's emphasis on channel-based data flow within directed acyclic graphs.
+* `Worker`: Package worker provides a robust and efficient worker pool implementation.
+* `Workflow`: Package workflow implements a flexible workflow system based on directed acyclic graphs (DAGs).
 
-Events refer to a series of behaviors performed under specific conditions or time points during workflow execution.
-
-For example, some actions need to be performed before and after the execution of the workflow, before and after the execution of a certain transit, and after an error is reported.
-
-There are already several predefined event points in `simple.DAG`. Correspondingly, in `standard.DAG`, event points are more abundant.
-
-Some features rely on event features, such as logs, progress tracking, error collection, etc. For details, please refer to the introduction of the corresponding features.
-
-### Context
-
-Context is used to represent the values, signals, etc. used to execute all methods of the context at one time.
-
-Context parameters can be used to pass values. It can be accessed by any method, but it can only be read and added, not be modified and deleted.
-
-### Transit
-
-New features are mainly concentrated in `channel` and `worker`.
+The above code packages can be used separately (some code packages are referenced).
