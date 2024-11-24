@@ -18,7 +18,7 @@
   - Default logger: Log events are output to the standard output and standard error.
   - Error collector: Collect errors generated during workflow execution.
 
-# v1.1.0 (TBD) released at late Aug., 2024
+# v1.1.0 (TBD) released at late Dec., 2024
 
 ## [`simple.DAG`](workflow/simple)
 
